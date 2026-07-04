@@ -1,0 +1,24 @@
+[
+  {
+    "name": "Jordan",
+    "channel": "website form",
+    "location": "Gilbert, AZ",
+    "timeframe": "today",
+    "message": "Locked out of my house and need help today. I can show ID. What is the soonest you can come out?"
+  },
+  {
+    "name": "Maya",
+    "channel": "email",
+    "location": "Mesa, AZ",
+    "timeframe": "this week",
+    "message": "We just moved into a new place and want the front and garage doors rekeyed sometime this week. Can you send an estimate?"
+  },
+  {
+    "name": "Chris",
+    "channel": "text",
+    "location": "Chandler, AZ",
+    "timeframe": "not urgent",
+    "message": "Do you install smart locks? Looking at options for my rental but not in a rush."
+  }
+]
+
